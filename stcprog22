@@ -1,0 +1,15 @@
+# include < stdio .h >
+int main () {
+int a = 10 , * p ; // declaration
+p = & a ; // initialisation
+printf ("a: %d\n", a );
+printf (" value at p: %d\n", * p );
+printf (" address of a: %p\n", ( void *)& a );
+printf (" address held in p: %p\n", ( void *) p );
+printf ("a and *p: %d %d\n", a , * p );
+a = a + 10;
+printf ("a and *p after : %d %d\n", a , * p );
+* p = * p + 10;
+printf (" again a and *p after : %d %d\n", a , * p );
+return 0;
+}
